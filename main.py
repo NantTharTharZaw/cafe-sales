@@ -38,3 +38,6 @@ def prepare_sales(df:pd.DataFrame):
 def clean_sales():
    df = pd.read_csv("dirty_cafe_sales.csv",dtype="string", keep_default_na=False)
    prepare_sales(df)
+
+BASE_DIR = Path(__file__).resolve().parent
+INPUT_FILE = BASE_DIR / "dirty_cafe_sales.csv"
